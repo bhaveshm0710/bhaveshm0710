@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+<title id="t">Resume</title>
+<rect width="256" height="256" rx="60" fill="#0f9d8a"/>
+<path d="M76 44h72l40 40v116a14 14 0 0 1-14 14H76a14 14 0 0 1-14-14V58a14 14 0 0 1 14-14Z" fill="#fff"/>
+<path d="M148 44l40 40h-28a12 12 0 0 1-12-12Z" fill="#a9e3da"/>
+<circle cx="102" cy="92" r="15" fill="#0f9d8a"/>
+<path d="M78 128a24 20 0 0 1 48 0Z" fill="#0f9d8a"/>
+<path d="M84 152h82M84 172h82M84 192h52" stroke="#0f9d8a" stroke-width="10" stroke-linecap="round"/>
+</svg>
